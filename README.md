@@ -18,22 +18,7 @@ Provided real noisy traces collected from an unmasked AES implementation.
 Objective: Recover the 16-byte AES key under realistic conditions, including alignment errors, noise, and jitter.
 
 (See Problem_Statement.pdf
- for full details.)
-
-## Repository Structure
-├── Problem_Statement.pdf         
-├── Hackathon_Task1.ipynb         
-├── Hackathon_Task2.ipynb         
-├── traces/                      
-│   ├── simulated_traces.csv
-│   └── real_power_trace.csv
-├── task1_rank/                  
-│   ├── k0_rankings
-│   ├── ranked_guesses_k10
-├── task2_rank/                 
-│   ├── k0_rankings
-├── final_key_task1.txt
-└── final_key_task2.txt           
+ for full details.)      
 
 
 ## Results
