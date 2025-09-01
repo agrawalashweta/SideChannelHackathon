@@ -22,17 +22,28 @@ Objective: Recover the 16-byte AES key under realistic conditions, including ali
 
 📂 Repository Structure
 .
-├── Problem_Statement.pdf        # Official hackathon problem statement
-├── Hackathon_task1.ipynb         # Notebook for Task 1 (simulated traces)
-├── Hackathon_task2.ipynb         # Notebook for Task 2 (real traces)
-├── traces/                      # Provided power trace files
+├── Problem_Statement.pdf
+       # Official hackathon problem statement
+├── Hackathon_task1.ipynb  
+       # Notebook for Task 1 (simulated traces)
+├── Hackathon_task2.ipynb 
+        # Notebook for Task 2 (real traces)
+├── traces/       
+               # Provided power trace files
 │   ├── simulated_traces.csv
+
 │   └── real_power_trace.csv
-├── task1_rank/              # Ranked key byte files for Task 2
+
+├── task1_rank/    
+          # Ranked key byte files for Task 2
 │   ├── k0_rankings
+
 │   └── ranked_guesses_k10
-├── final_key_task1.txt          # Final recovered AES key (Task 1)
-└── final_key_task2.txt          # Final recovered AES key (Task 2)
+
+├── final_key_task1.txt 
+         # Final recovered AES key (Task 1)
+└── final_key_task2.txt   
+       # Final recovered AES key (Task 2)
 
 
 ## Results
