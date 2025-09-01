@@ -20,30 +20,24 @@ Objective: Recover the 16-byte AES key under realistic conditions, including ali
 (See Problem_Statement.pdf
  for full details.)
 
-📂 Repository Structure
+## Repository Structure
 .
-├── Problem_Statement.pdf
-       # Official hackathon problem statement
-├── Hackathon_task1.ipynb  
-       # Notebook for Task 1 (simulated traces)
-├── Hackathon_task2.ipynb 
-        # Notebook for Task 2 (real traces)
-├── traces/       
-               # Provided power trace files
+├── Problem_Statement.pdf         # Hackathon problem statement
+├── Hackathon_Task1.ipynb         # Solution notebook for Task 1 (simulated traces)
+├── Hackathon_Task2.ipynb         # Solution notebook for Task 2 (real traces)
+├── traces/                       # Provided trace files
 │   ├── simulated_traces.csv
-
 │   └── real_power_trace.csv
-
-├── task1_rank/    
-          # Ranked key byte files for Task 2
-│   ├── k0_rankings
-
-│   └── ranked_guesses_k10
-
-├── final_key_task1.txt 
-         # Final recovered AES key (Task 1)
-└── final_key_task2.txt   
-       # Final recovered AES key (Task 2)
+├── k0_rankings/                  # Ranked key-byte guesses for round key 0
+│   ├── byte_00.txt
+│   ├── byte_01.txt
+│   └── ... byte_15.txt
+├── k10_rankings/                 # Ranked key-byte guesses for round key 10
+│   ├── byte_00.txt
+│   ├── byte_01.txt
+│   └── ... byte_15.txt
+├── final_key_task1.txt           # Final recovered AES key (Task 1)
+└── final_key_task2.txt           # Final recovered AES key (Task 2)
 
 
 ## Results
@@ -60,7 +54,7 @@ git clone https://github.com/<username>/SideChannelHackathon.git
 cd SideChannelHackathon
 
 
-Open and run the notebooks (Hackathin_task1.ipynb, Hackathon_task2.ipynb) in Jupyter.
+Open and run the notebooks (Hackathon_task1.ipynb, Hackathon_task2.ipynb) in Jupyter.
 
 Outputs:
 
