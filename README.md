@@ -21,7 +21,6 @@ Objective: Recover the 16-byte AES key under realistic conditions, including ali
  for full details.)
 
 ## Repository Structure
-.
 ├── Problem_Statement.pdf         
 ├── Hackathon_Task1.ipynb         
 ├── Hackathon_Task2.ipynb         
